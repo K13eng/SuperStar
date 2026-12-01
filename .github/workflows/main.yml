@@ -29,4 +29,4 @@ jobs:
           CHAOXING_USERNAME: ${{ secrets.CHAOXING_USERNAME }}
           CHAOXING_PASSWORD: ${{ secrets.CHAOXING_PASSWORD }}
           CHAOXING_COURSE_LIST: ${{ secrets.CHAOXING_COURSE_LIST }}
-        run: python main.py -u "$CHAOXING_USERNAME" -p "$CHAOXING_PASSWORD" -l "$CHAOXING_COURSE_LIST"
+        run: https://mooc1.chaoxing.com/mooc-ans/course/portal/9euc1Y7ufm2e_YWOpojbz https://mooc1.chaoxing.com/mooc-ans/course/portal/yGZhOzpgSOCL9cbYg3Xyig== https://mooc1.chaoxing.com/mooc-ans/course/portal/M0l8_WcndoBmZi38jPSPwg==https://mooc1.chaoxing.com/mooc-ans/course/portal/RK60Xl42K86lSROBF45VmA==https://mooc1.chaoxing.com/mooc-ans/course/portal/XCZ9auxNorwLopbvyQ5WFg==
